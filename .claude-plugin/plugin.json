@@ -1,0 +1,18 @@
+{
+  "name": "menopause-brain-fog-starter",
+  "displayName": "Menopause Brain Fog & Memory Guide - Free Starter",
+  "version": "1.0.0",
+  "description": "A calm, evidence-based introduction for women in perimenopause and menopause in Canada and the United States to the brain fog and memory changes many women notice: what brain fog is, what studies show about memory during the menopause transition, why it happens, why it is usually not dementia, and the warning signs that need a doctor and how soon. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-brain-fog-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-brain-fog-starter/issues",
+  "keywords": [
+    "menopause",
+    "brain fog",
+    "memory",
+    "perimenopause",
+    "women's health"
+  ]
+}
